@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>طراحی سایت در اصفهان | اریک</title>
+<meta name="description" content="طراحی سایت ساده، سریع و شیشه‌ای برای کسب‌وکارهای کوچک در اصفهان. نمونه‌کار ببینید و طرح اولیه رایگان بگیرید.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+<style>
+:root{
+  --bg:#eef2fb;--ink:#14213d;--muted:#58657d;--accent:#3b63ff;--accent-ink:#fff;
+  --glass:rgba(255,255,255,.55);--glass-line:rgba(255,255,255,.85);--shadow:0 12px 40px rgba(40,60,120,.12);
+  --blob1:#9db4ff;--blob2:#ffc8e3;--blob3:#b8f0de;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1324;--ink:#eef2fb;--muted:#a3aec7;--accent:#7b99ff;--accent-ink:#0d1324;--glass:rgba(30,40,70,.5);--glass-line:rgba(255,255,255,.12);--shadow:0 12px 40px rgba(0,0,0,.35);--blob1:#2b3f8f;--blob2:#6b2b55;--blob3:#1c5b4c}}
+:root[data-theme="dark"]{--bg:#0d1324;--ink:#eef2fb;--muted:#a3aec7;--accent:#7b99ff;--accent-ink:#0d1324;--glass:rgba(30,40,70,.5);--glass-line:rgba(255,255,255,.12);--shadow:0 12px 40px rgba(0,0,0,.35);--blob1:#2b3f8f;--blob2:#6b2b55;--blob3:#1c5b4c}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.9 Vazirmatn,Tahoma,system-ui,sans-serif;position:relative;overflow-x:hidden;min-height:100%}
+body::before,body::after,.blob{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(80px);opacity:.75;pointer-events:none}
+body::before{width:420px;height:420px;background:var(--blob1);top:-120px;right:-100px}
+body::after{width:380px;height:380px;background:var(--blob2);bottom:-120px;left:-80px}
+.blob{width:300px;height:300px;background:var(--blob3);top:45%;left:40%}
+h1,h2,h3{margin:0 0 .5em;line-height:1.4;font-weight:800}
+h1{font-size:clamp(2rem,6vw,3.3rem)}
+h2{font-size:clamp(1.5rem,4vw,2.1rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em;max-width:60ch}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:60px 0}
+.glass{background:var(--glass);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--glass-line);border-radius:20px;box-shadow:var(--shadow)}
+nav{display:flex;justify-content:space-between;align-items:center;margin:16px 0;padding:12px 20px}
+nav .logo{font-weight:800;text-decoration:none}
+nav a.link{margin-inline-start:20px;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a.link:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:12px 24px;border-radius:99px;text-decoration:none;font-weight:600;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:var(--glass);color:var(--ink);border:1px solid var(--glass-line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:40px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{padding:24px}
+.card p{color:var(--muted);margin:0}
+.price{font-size:1.35rem;font-weight:800;margin:4px 0 10px;color:var(--accent)}
+.note{font-size:.85rem;color:var(--muted);margin-top:16px}
+.mini{overflow:hidden;padding:0}
+.mini .top{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--glass-line)}
+.mini .top i{width:8px;height:8px;border-radius:50%;background:var(--muted);opacity:.4}
+.mini .body{padding:18px;min-height:190px}
+.mini .t{font-weight:800;font-size:1.05rem;margin-bottom:6px}
+.mini .l{height:7px;border-radius:4px;background:var(--muted);opacity:.25;margin-bottom:6px}
+.mini .pill{display:inline-block;margin:10px 0 14px;padding:5px 16px;border-radius:99px;color:#fff;font-size:.8rem}
+.mini .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mini .tiles div{height:44px;border-radius:10px;opacity:.28}
+.mini .cap{padding:14px 18px;border-top:1px solid var(--glass-line)}
+.mini .cap p{font-size:.9rem;margin:0}
+.badge{font-size:.75rem;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.steps .card{padding:20px}
+.steps .card b{display:block;font-size:.85rem;color:var(--accent);margin-bottom:4px}
+.contact{padding:48px 24px;text-align:center}
+.contact p{margin-inline:auto;color:var(--muted)}
+footer{padding:20px 0 40px;color:var(--muted);font-size:.9rem;text-align:center}
+@media (max-width:760px){.hero{grid-template-columns:1fr}nav a.link{display:none}section{padding:44px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="blob"></div>
+<div class="wrap">
+  <nav class="glass">
+    <a class="logo" href="#top" data-name>اریک</a>
+    <div><a class="link" href="#services">خدمات</a><a class="link" href="#work">نمونه‌کار</a><a class="link" href="#process">مراحل کار</a><a class="link" href="#contact">تماس</a></div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <h1>یک سایت ساده و سریع که برایتان مشتری می‌آورد.</h1>
+      <p class="lead">من <span data-name>اریک</span> هستم، اهل اصفهان. برای کسب‌وکارهای کوچک و فریلنسرها سایت می‌سازم تا مشتری‌ها شما را پیدا کنند، به شما اعتماد کنند و با یک کلیک تماس بگیرند.</p>
+      <div class="actions">
+        <a class="btn" id="tg1" href="#">طرح اولیه رایگان بگیرید</a>
+        <a class="btn alt" href="#work">نمونه‌کارها</a>
+      </div>
+    </div>
+    <div class="glass card" aria-hidden="true">
+      <div class="mini" style="box-shadow:none;background:none;border:0">
+        <div class="body" style="padding:6px 0 0">
+          <div class="t">سایت شما اینجا</div><div class="l" style="width:85%"></div><div class="l" style="width:65%"></div>
+          <span class="pill" style="background:var(--accent)">تماس بگیرید</span>
+          <div class="tiles"><div style="background:var(--accent)"></div><div style="background:var(--accent)"></div><div style="background:var(--accent)"></div></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="services">
+    <h2>خدمات</h2>
+    <div class="grid" id="services-grid"></div>
+    <p class="note">قیمت‌ها نمونه است و بعد از گفتگو درباره نیاز شما نهایی می‌شود.</p>
+  </section>
+
+  <section id="work">
+    <h2>نمونه‌کارها</h2>
+    <p>این‌ها طرح‌های نمونه هستند که نشان می‌دهند سایت شما چه شکلی می‌شود.</p>
+    <div class="grid" id="projects"></div>
+  </section>
+
+  <section id="process">
+    <h2>مراحل کار</h2>
+    <div class="steps">
+      <div class="glass card"><b>مرحله ۱</b><h3>گفتگو درباره کسب‌وکار</h3><p>چه می‌فروشید و مشتری‌هایتان چه کسانی هستند.</p></div>
+      <div class="glass card"><b>مرحله ۲</b><h3>طرح اولیه رایگان</h3><p>قبل از پرداخت، پیش‌نمایش صفحه اصلی را می‌بینید.</p></div>
+      <div class="glass card"><b>مرحله ۳</b><h3>تایید و پرداخت نیمی از مبلغ</h3><p>سایت کامل ساخته می‌شود و اصلاحات هم شامل است.</p></div>
+      <div class="glass card"><b>مرحله ۴</b><h3>تحویل</h3><p>مبلغ باقی‌مانده هنگام تحویل پرداخت می‌شود و سایت آنلاین می‌شود.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="glass contact" id="contact">
+      <h2>برای کسب‌وکارتان سایت می‌خواهید؟</h2>
+      <p>نام کسب‌وکار و کارتان را در تلگرام برایم بفرستید تا یک طرح اولیه رایگان برایتان بسازم.</p>
+      <div class="actions" style="justify-content:center">
+        <a class="btn" id="tg2" href="#">پیام در تلگرام</a>
+        <a class="btn alt" id="mail" href="#">ایمیل</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© <span id="yr"></span> <span data-name>اریک</span> · طراحی سایت، اصفهان، ایران</footer>
+</div>
+
+<script>
+// این بخش را ویرایش کنید: متن، لینک‌ها، قیمت‌ها و نمونه‌کارها.
+var CONFIG = {
+  name: "اریک",
+  telegram: "https://t.me/Erikhovsep",
+  email: "erichovsepian22@gmail.com",
+  services: [
+    {title: "سایت تک‌صفحه‌ای", price: "از ۳٬۰۰۰٬۰۰۰ تومان", text: "معرفی شما، خدمات، قیمت‌ها، عکس‌ها و دکمه تماس. روی موبایل عالی کار می‌کند."},
+    {title: "سایت چندصفحه‌ای", price: "از ۷٬۰۰۰٬۰۰۰ تومان", text: "صفحه اصلی، خدمات، گالری، درباره ما و تماس. آماده برای دیده شدن در گوگل."},
+    {title: "پشتیبانی ماهانه", price: "ماهانه ۵۰۰٬۰۰۰ تومان", text: "تغییر متن و عکس، رفع مشکل و کمک برای میزبانی سایت."}
+  ],
+  projects: [
+    {title: "آرایشگاه مردانه", text: "یک صفحه با قیمت‌ها، ساعت کاری و دکمه رزرو.", color: "#3b63ff", cta: "رزرو نوبت"},
+    {title: "شیرینی‌پزی خانگی", text: "منوی کامل با عکس و دکمه سفارش در تلگرام.", color: "#e0577f", cta: "ثبت سفارش"},
+    {title: "نمونه‌کار شخصی", text: "سایت مینیمال برای نمایش پروژه‌ها و راه‌های تماس.", color: "#16a37f", cta: "تماس با من"}
+  ]
+};
+try{
+  document.querySelectorAll("[data-name]").forEach(function(e){e.textContent=CONFIG.name});
+  document.getElementById("tg1").href=CONFIG.telegram;
+  document.getElementById("tg2").href=CONFIG.telegram;
+  document.getElementById("mail").href="mailto:"+CONFIG.email;
+  document.getElementById("yr").textContent=new Date().getFullYear();
+  var sg=document.getElementById("services-grid");
+  CONFIG.services.forEach(function(s){
+    var d=document.createElement("div");d.className="glass card";
+    var h=document.createElement("h3");h.textContent=s.title;
+    var p=document.createElement("div");p.className="price";p.textContent=s.price;
+    var x=document.createElement("p");x.textContent=s.text;
+    d.append(h,p,x);sg.appendChild(d);
+  });
+  var box=document.getElementById("projects");
+  CONFIG.projects.forEach(function(p){
+    var d=document.createElement("div");d.className="glass card mini";
+    d.innerHTML='<div class="top"><i></i><i></i><i></i></div><div class="body"><div class="t"></div><div class="l" style="width:85%"></div><div class="l" style="width:60%"></div><span class="pill"></span><div class="tiles"><div></div><div></div><div></div></div></div><div class="cap"><h3></h3><p></p></div>';
+    d.querySelector(".t").textContent=p.title;
+    var pill=d.querySelector(".pill");pill.textContent=p.cta;pill.style.background=p.color;
+    d.querySelectorAll(".tiles div").forEach(function(t){t.style.background=p.color});
+    d.querySelector(".cap h3").textContent=p.title;
+    d.querySelector(".cap p").textContent=p.text;
+    box.appendChild(d);
+  });
+}catch(e){console.error(e)}
+</script>
+</body>
+</html>
